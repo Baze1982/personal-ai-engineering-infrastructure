@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100" role="img" aria-label="development_workflow">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#52616C"/></marker></defs>
+<rect width="1000" height="100" fill="#fff" rx="8"/>
+<path d="M238 49 H258" fill="none" stroke="#52616C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M488 49 H508" fill="none" stroke="#52616C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M738 49 H758" fill="none" stroke="#52616C" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="8" y="15" width="230" height="68" rx="7" fill="#EDF3F7" stroke="#315E79" stroke-width="1.6"/>
+<text x="123.0" y="44.0" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#17364D">Intake &amp; initiation</text>
+<text x="123.0" y="64.0" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#17364D">Scope and constraints</text>
+<rect x="258" y="15" width="230" height="68" rx="7" fill="#EDF3F7" stroke="#315E79" stroke-width="1.6"/>
+<text x="373.0" y="44.0" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#17364D">Design &amp; baseline</text>
+<text x="373.0" y="64.0" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#17364D">Freeze dependencies</text>
+<rect x="508" y="15" width="230" height="68" rx="7" fill="#EDF3F7" stroke="#315E79" stroke-width="1.6"/>
+<text x="623.0" y="44.0" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#17364D">Approval &amp; execution</text>
+<text x="623.0" y="64.0" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#17364D">Authorized scope</text>
+<rect x="758" y="15" width="230" height="68" rx="7" fill="#EDF3F7" stroke="#315E79" stroke-width="1.6"/>
+<text x="873.0" y="44.0" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#17364D">Review &amp; acceptance</text>
+<text x="873.0" y="64.0" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#17364D">Findings and decision</text>
+</svg>

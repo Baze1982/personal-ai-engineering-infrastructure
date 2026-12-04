@@ -1,0 +1,62 @@
+# Personal AI-Assisted Engineering Infrastructure
+
+**Applying semiconductor engineering workflow expertise to governed AI-assisted development.**
+
+I have 23 years of experience in the semiconductor industry, including EDA workflow development, engineering tool integration, development environment improvement, and engineering support. This personal project applies those methods to a development environment built around generative AI.
+
+The goal is not simply to automate coding, but to make requirements, configurations, approvals, execution evidence, and acceptance decisions traceable throughout the engineering lifecycle.
+
+## Conceptual architecture
+
+![Conceptual architecture: the human owner, development office, coordinator, developer and reviewer, shared standards and storage](architecture.svg)
+
+Components are at different stages of development and validation. The diagram does not imply that all integration or automated role-to-role communication is operational.
+
+## Engineering principles
+
+- **Human-in-the-loop governance:** I define requirements, design policies, authorization boundaries, and final acceptance criteria.
+- **Separation of responsibilities:** Development and review are assigned to separate AI roles. The degree of review independence must be established for each evaluation; separate chats alone do not prove independence of models or environments.
+- **Configuration management:** Versioned baselines, SHA-256 checksums, manifests, and retained revisions support traceable handoffs.
+- **Controlled execution:** Work is limited to authorized scope. Unresolved prerequisites and approval-dependent actions remain on hold.
+- **Documentation quality:** Common documentation standards, document identifiers, review records, and quality checks support consistent deliverables.
+
+## Engineering foundations
+
+| Component | Purpose | Recorded maturity (4 December 2026) |
+| --- | --- | --- |
+| Personal Skill Architecture (PSA) | Skill selection and execution governance | Formal application pending |
+| Personal Document Standard (PDS) | Documentation, identification and QA | Standards and numbering revision; further qualification pending |
+| Personal Development Office (PDO) | Project preparation and closeout audit | Conceptual design approved; preparation and remediation underway |
+| Personal Project Manager (PPM) | Project, workflow and dependency management | Candidate development and static verification |
+| Personal Development Environment Management (PDEM) | Execution environments and isolation | Limited candidate validation |
+| Personal Research | Information gathering and analysis | Research support; integrated status not established here |
+
+ChatGPT and Codex support different parts of the workflow, subject to available capabilities and permissions. Google Drive is used for authorized artifact preservation and handoffs.
+
+## Development workflow
+
+![Development lifecycle from intake to independent review and acceptance](development_workflow.svg)
+
+The owner retains approval and final acceptance authority. The coordinator organizes work, the Developer designs and implements, and the Reviewer evaluates the specified evidence. Outstanding approval gates remain in effect.
+
+## Selected validation results
+
+| Area | Recorded evidence | Limitations |
+| --- | --- | --- |
+| PSA | 14/14 document addenda independently cross-checked | 0/14 formally baselined; not product execution tests |
+| PDEM | Six runs; 89/89 synthetic cases; 42/42 original logs independently rechecked | Limited scope; formal acceptance and remaining evidence requirements unresolved |
+| PPM | 1,880/1,880 developer regression cases | 0/1,880 independent product tests |
+| PDO | Conceptual design approved by the owner | 10 subsequent static review findings registered; remediation authorized; operational test passes not established |
+
+These figures are reported in personal project records as of 4 December 2026. The evaluation scopes differ; they are not a combined certification or pass rate. Time and cost savings have not yet been measured.
+
+## Current direction
+
+Complete and evaluate PDO, then assess Codex-based workflows through a limited resumption of PDS development. The evaluation will cover standards compliance, role-to-role communication, separate evaluation, authoritative artifact management, and stopping for approval. Further integration and project resumption depend on successful validation and explicit authorization.
+
+## Documentation
+
+- [Executive summary (PDF)](Executive_Summary_EN.pdf)
+- [Technical overview (PDF)](Technical_Overview_EN.pdf)
+
+This is an ongoing personal engineering project, not a claim of a fully autonomous or production-certified platform. All examples concern personal development assets. The methods draw on professional experience without disclosing former or current employers' proprietary information.
