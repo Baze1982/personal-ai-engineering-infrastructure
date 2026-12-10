@@ -54,6 +54,12 @@ These figures are reported in personal project records as of 4 December 2026. Th
 
 Complete and evaluate PDO, then assess Codex-based workflows through a limited resumption of PDS development. The evaluation will cover standards compliance, role-to-role communication, separate evaluation, authoritative artifact management, and stopping for approval. Further integration and project resumption depend on successful validation and explicit authorization.
 
+## Related Projects
+
+- [AI Organization Architecture & Governance](https://github.com/Baze1982/ai-organization-architecture)
+
+  A complementary technical report describing the organizational architecture, governance framework, separation of responsibilities, and human-controlled decision-making for AI-assisted operations.
+
 ## Documentation
 
 - [Executive summary (PDF)](Executive_Summary_EN.pdf)
