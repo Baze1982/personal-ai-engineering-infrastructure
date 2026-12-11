@@ -54,6 +54,19 @@ These figures are reported in personal project records as of 4 December 2026. Th
 
 Complete and evaluate PDO, then assess Codex-based workflows through a limited resumption of PDS development. The evaluation will cover standards compliance, role-to-role communication, separate evaluation, authoritative artifact management, and stopping for approval. Further integration and project resumption depend on successful validation and explicit authorization.
 
+## From AAD to ADA
+
+Inspired by Electronic Design Automation (EDA), this project explores the transition between two conceptual stages of AI-enabled engineering:
+
+- **AAD — AI-Assisted Design:** Human-led engineering supported by AI tools and agents.
+- **ADA — AI Design Automation:** Automation of engineering workflows through coordinated AI agents under human governance.
+
+This infrastructure aims to support that transition through standardized development workflows, controlled execution environments, configuration management, independent verification, and quality assurance.
+
+The long-term objective is to enable humans to focus on defining requirements, making strategic decisions, and granting final approval, while AI agents perform and coordinate authorized engineering activities.
+
+AAD and ADA are used here as conceptual research terms. ADA represents a long-term research objective rather than a demonstrated operational capability.
+
 ## Related Projects
 
 - [AI Organization Architecture & Governance](https://github.com/Baze1982/ai-organization-architecture)
