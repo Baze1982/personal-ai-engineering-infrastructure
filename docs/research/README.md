@@ -10,5 +10,3 @@ This directory contains public-edition documents on AI-enabled engineering and o
 | Chat handover and operational design | [PDF](03-chat-handover/Chat_Handover_Operational_Design_JA_Public_R1_R7Style.pdf) | [PDF](03-chat-handover/Chat_Handover_Operational_Design_EN_Public_R1_R7Style.pdf) | Public research report |
 
 The documents have different scopes and evidence levels. Design proposals, reported technical evaluations, and anonymized case analyses should not be interpreted as equivalent forms of validation. Refer to each document's status and limitations.
-
-Chat-handover research is not included in this public index. Two related files are supplied separately in the package under `review-pending-not-for-publication/`; their publication status requires review before release.
