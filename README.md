@@ -78,4 +78,18 @@ AAD and ADA are used here as conceptual research terms. ADA represents a long-te
 - [Executive summary (PDF)](Executive_Summary_EN.pdf)
 - [Technical overview (PDF)](Technical_Overview_EN.pdf)
 
+## Research and Design Documents
+
+This repository includes bilingual research and design documents covering AI-enabled engineering environments and operational improvements.
+
+The publications cover the following topics:
+
+- **AI Work Environment Redesign:** Separation of responsibilities between AI and programs, and the redesign of supporting work environments.
+- **Database Workflow Efficiency:** Separation of deterministic processing and selective information transfer to AI.
+- **Overengineering and Excessive Quality Assurance:** A case study on aligning implementation scope and verification burden with business requirements.
+
+**[Browse Research and Design Documents](docs/research/README.md)**
+
+Japanese and English editions are provided where available. Each document identifies its publication status, scope, and verification limitations.
+
 This is an ongoing personal engineering project, not a claim of a fully autonomous or production-certified platform. All examples concern personal development assets. The methods draw on professional experience without disclosing former or current employers' proprietary information.
