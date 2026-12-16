@@ -32,12 +32,12 @@ Within the published R0.10.1 PoC test scope, chat-to-chat queueing, bidirectiona
 
 | Component | Purpose | Recorded maturity (4 December 2026) |
 | --- | --- | --- |
-| Personal Skill Architecture (PSA) | Skill selection and execution governance | Formal application pending |
-| Personal Document Standard (PDS) | Documentation, identification and QA | Standards and numbering revision; further qualification pending |
-| Personal Development Office (PDO) | Project preparation and closeout audit | Conceptual design approved; preparation and remediation underway |
-| Personal Project Manager (PPM) | Project, workflow and dependency management | Candidate development and static verification |
-| Personal Development Environment Management (PDEM) | Execution environments and isolation | Limited candidate validation |
-| Personal Research | Information gathering and analysis | Research support; integrated status not established here |
+| Skill Governance | Skill selection and execution governance | Formal application pending |
+| Document Standards | Documentation, identification and QA | Standards and numbering revision; further qualification pending |
+| Development Office | Project preparation and closeout audit | Conceptual design approved; preparation and remediation underway |
+| Project Management | Project, workflow and dependency management | Candidate development and static verification |
+| Execution Environment | Execution environments and isolation | Limited candidate validation |
+| Research Support | Information gathering and analysis | Research support; integrated status not established here |
 
 ChatGPT and Codex support different parts of the workflow, subject to available capabilities and permissions. Google Drive is used for authorized artifact preservation and handoffs.
 
@@ -51,16 +51,16 @@ The owner retains approval and final acceptance authority. The coordinator organ
 
 | Area | Recorded evidence | Limitations |
 | --- | --- | --- |
-| PSA | 14/14 document addenda independently cross-checked | 0/14 formally baselined; not product execution tests |
-| PDEM | Six runs; 89/89 synthetic cases; 42/42 original logs independently rechecked | Limited scope; formal acceptance and remaining evidence requirements unresolved |
-| PPM | 1,880/1,880 developer regression cases | 0/1,880 independent product tests |
-| PDO | Conceptual design approved by the owner | 10 subsequent static review findings registered; remediation authorized; operational test passes not established |
+| Skill Governance | 14/14 document addenda independently cross-checked | 0/14 formally baselined; not product execution tests |
+| Execution Environment | Six runs; 89/89 synthetic cases; 42/42 original logs independently rechecked | Limited scope; formal acceptance and remaining evidence requirements unresolved |
+| Project Management | 1,880/1,880 developer regression cases | 0/1,880 independent product tests |
+| Development Office | Conceptual design approved by the owner | 10 subsequent static review findings registered; remediation authorized; operational test passes not established |
 
 These figures are reported in personal project records as of 4 December 2026. The evaluation scopes differ; they are not a combined certification or pass rate. Time and cost savings have not yet been measured.
 
 ## Current direction
 
-The public development baseline of 4 December 2026 identified PDO evaluation and further assessment of controlled development workflows, standards compliance, role-to-role communication and independent evaluation as engineering objectives. The component maturity and validation figures above remain dated historical records, not updated acceptance decisions.
+The public development baseline of 4 December 2026 identified evaluation of the Development Office and further assessment of controlled development workflows, standards compliance, role-to-role communication and independent evaluation as engineering objectives. The component maturity and validation figures above remain dated historical records, not updated acceptance decisions.
 
 The communication PoC published on 16 December 2026 adds a concrete implementation of a separate communication layer toward these objectives. Future directions include validating the remaining user-facing round trip, further integration of the communication layer, and exploring communication across different AI environments. The design continues to prioritize existing capabilities, deterministic processing outside AI where practical, selective information transfer, and controlled handovers. Further integration and operational adoption remain subject to validation and human authorization.
 
