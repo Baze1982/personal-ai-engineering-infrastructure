@@ -8,9 +8,17 @@ The goal is not simply to automate coding, but to make requirements, configurati
 
 ## Conceptual architecture
 
-![Conceptual architecture: the human owner, development office, coordinator, developer and reviewer, shared standards and storage](architecture.svg)
+![Logical engineering architecture, limited PBX-inspired communication PoC, shared foundations and storage](architecture.svg)
 
-Components are at different stages of development and validation. The diagram does not imply that all integration or automated role-to-role communication is operational.
+Public architecture overview updated 16 December 2026. The organizational roles and shared engineering foundations remain a logical design. The communication layer is a separately verified, limited PoC; the diagram does not imply deployment to every role, full integration, or autonomous operation.
+
+### AI Communication Platform
+
+A PBX-inspired communication exchange combines a persistent Python bot (EXCHANGE), a Chrome extension (ADAPTER) and SQLite-backed message queues and state. The design separates AI reasoning and text generation from deterministic communication control, without using MCP or direct LLM API calls.
+
+Within the published R0.10.1 PoC test scope, chat-to-chat queueing, bidirectional communication and reply delivery were verified, with manual recovery in one integrated test. A user-initiated data round trip was verified; the central-management-initiated round trip remains pending after outbound registration. The designated user chat is restricted to communication with central management. Cross-network and cross-AI-environment connections remain future concepts.
+
+[Development report and verification scope — English / 日本語](https://github.com/Baze1982/ai-organization-architecture/tree/main/docs/communication-platform)
 
 ## Engineering principles
 
@@ -35,9 +43,9 @@ ChatGPT and Codex support different parts of the workflow, subject to available 
 
 ## Development workflow
 
-![Development lifecycle from intake to independent review and acceptance](development_workflow.svg)
+![Development lifecycle with independent review and acceptance plus limited communication PoC support](development_workflow.svg)
 
-The owner retains approval and final acceptance authority. The coordinator organizes work, the Developer designs and implements, and the Reviewer evaluates the specified evidence. Outstanding approval gates remain in effect.
+The owner retains approval and final acceptance authority. The coordinator organizes work, the Developer designs and implements, and the Reviewer evaluates the specified evidence. Outstanding approval gates remain in effect. The communication panel illustrates the separately verified message exchange path; it does not add a workflow stage, replace approval authority, or imply end-to-end automation of this development lifecycle.
 
 ## Selected validation results
 
@@ -52,7 +60,9 @@ These figures are reported in personal project records as of 4 December 2026. Th
 
 ## Current direction
 
-Complete and evaluate PDO, then assess Codex-based workflows through a limited resumption of PDS development. The evaluation will cover standards compliance, role-to-role communication, separate evaluation, authoritative artifact management, and stopping for approval. Further integration and project resumption depend on successful validation and explicit authorization.
+The public development baseline of 4 December 2026 identified PDO evaluation and further assessment of controlled development workflows, standards compliance, role-to-role communication and independent evaluation as engineering objectives. The component maturity and validation figures above remain dated historical records, not updated acceptance decisions.
+
+The communication PoC published on 16 December 2026 adds a concrete implementation of a separate communication layer toward these objectives. Future directions include validating the remaining user-facing round trip, further integration of the communication layer, and exploring communication across different AI environments. The design continues to prioritize existing capabilities, deterministic processing outside AI where practical, selective information transfer, and controlled handovers. Further integration and operational adoption remain subject to validation and human authorization.
 
 ## From AAD to ADA
 
@@ -87,6 +97,7 @@ The publications cover the following topics:
 - **AI Work Environment Redesign:** Separation of responsibilities between AI and programs, and the redesign of supporting work environments.
 - **Database Workflow Efficiency:** Separation of deterministic processing and selective information transfer to AI.
 - **Overengineering and Excessive Quality Assurance:** A case study on aligning implementation scope and verification burden with business requirements.
+- **Chat Handover and Operational Design:** A research report on continuity and operational design across conversation handovers.
 
 **[Browse Research and Design Documents](docs/research/README.md)**
 
