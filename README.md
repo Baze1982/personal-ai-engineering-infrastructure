@@ -45,9 +45,13 @@ ChatGPT and Codex support different parts of the workflow, subject to available 
 
 The proposed common development infrastructure extends the separation of responsibilities: AI focuses on thinking and non-routine judgment, Bots handle execution control, and programs handle deterministic processing. Common I/O and Bus contracts, purpose-specific Adapters, and reusable Standard, Communication, and Artifact Libraries are intended to support multiple products and reduce unnecessary AI workload.
 
-The concept applies EDA-inspired standardization and reuse to AI engineering. Version 0.1.3 is a design proposal, not a claim of completed implementation, measured performance improvement, or formal adoption.
+The concept applies EDA-inspired standardization and reuse to AI engineering. Version 0.1.3 remains the original design proposal. A subsequent development report documents local prototype implementation and preliminary evaluation, not formal product adoption.
 
-[Technical concept paper — English / 日本語](docs/research/04-standard-library-architecture/README.md)
+The integrated prototype passed 133/133 local tests after correction. In a synthetic test selecting 10 of 8,192 rows, sender-side filtering reduced input-body tokens by about 99.8%. No LLM calls or external communication were involved; actual inference costs, response quality and operational benefits remain unverified.
+
+Human responsibilities were specification definition and review; AI performed design, implementation, testing, analysis and report preparation.
+
+[Concept paper and development report — English / 日本語](docs/research/04-standard-library-architecture/README.md)
 
 ## Development workflow
 
@@ -106,7 +110,7 @@ The publications cover the following topics:
 - **Database Workflow Efficiency:** Separation of deterministic processing and selective information transfer to AI.
 - **Overengineering and Excessive Quality Assurance:** A case study on aligning implementation scope and verification burden with business requirements.
 - **Chat Handover and Operational Design:** A research report on continuity and operational design across conversation handovers.
-- **Standard Library Architecture:** A common development infrastructure concept to free AI from non-reasoning work.
+- **Standard Library Architecture:** A common development infrastructure concept to free AI from non-reasoning work, followed by a locally evaluated prototype development report.
 
 **[Browse Research and Design Documents](docs/research/README.md)**
 
