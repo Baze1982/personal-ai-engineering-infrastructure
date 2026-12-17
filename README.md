@@ -41,6 +41,14 @@ Within the published R0.10.1 PoC test scope, chat-to-chat queueing, bidirectiona
 
 ChatGPT and Codex support different parts of the workflow, subject to available capabilities and permissions. Google Drive is used for authorized artifact preservation and handoffs.
 
+### Standard Library Architecture (concept, 18 December 2026)
+
+The proposed common development infrastructure extends the separation of responsibilities: AI focuses on thinking and non-routine judgment, Bots handle execution control, and programs handle deterministic processing. Common I/O and Bus contracts, purpose-specific Adapters, and reusable Standard, Communication, and Artifact Libraries are intended to support multiple products and reduce unnecessary AI workload.
+
+The concept applies EDA-inspired standardization and reuse to AI engineering. Version 0.1.3 is a design proposal, not a claim of completed implementation, measured performance improvement, or formal adoption.
+
+[Technical concept paper — English / 日本語](docs/research/04-standard-library-architecture/README.md)
+
 ## Development workflow
 
 ![Development lifecycle with independent review and acceptance plus limited communication PoC support](development_workflow.svg)
@@ -98,6 +106,7 @@ The publications cover the following topics:
 - **Database Workflow Efficiency:** Separation of deterministic processing and selective information transfer to AI.
 - **Overengineering and Excessive Quality Assurance:** A case study on aligning implementation scope and verification burden with business requirements.
 - **Chat Handover and Operational Design:** A research report on continuity and operational design across conversation handovers.
+- **Standard Library Architecture:** A common development infrastructure concept to free AI from non-reasoning work.
 
 **[Browse Research and Design Documents](docs/research/README.md)**
 
