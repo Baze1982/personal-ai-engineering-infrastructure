@@ -14,6 +14,8 @@ Public architecture overview updated 16 December 2026. The organizational roles 
 
 ### AI Communication Platform
 
+**Operational status (19 December 2026):** Automated communication with ChatGPT through the browser extension is paused pending review of compliance with applicable Terms of Use. The historical PoC results below remain unchanged. [Full status note](https://github.com/Baze1982/ai-organization-architecture/tree/main/docs/communication-platform).
+
 A PBX-inspired communication exchange combines a persistent Python bot (EXCHANGE), a Chrome extension (ADAPTER) and SQLite-backed message queues and state. The design separates AI reasoning and text generation from deterministic communication control, without using MCP or direct LLM API calls.
 
 Within the published R0.10.1 PoC test scope, chat-to-chat queueing, bidirectional communication and reply delivery were verified, with manual recovery in one integrated test. A user-initiated data round trip was verified; the central-management-initiated round trip remains pending after outbound registration. The designated user chat is restricted to communication with central management. Cross-network and cross-AI-environment connections remain future concepts.
