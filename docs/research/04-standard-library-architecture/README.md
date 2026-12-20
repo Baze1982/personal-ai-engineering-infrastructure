@@ -38,6 +38,34 @@ The follow-up report documents the common development infrastructure from functi
 
 The results concern local synthetic-data tests with integrated release R0.3.1. They exclude actual LLM calls and external communication. Existing products were not modified; operational benefits, AI response quality, actual costs and development and maintenance savings remain to be evaluated.
 
+## Application report — CRDU edition
+
+Public application report | First edition | 20 December 2026 | Existing product evaluation
+
+- [English edition (PDF)](Standard_Library_Application_Report_CRDU_Public_EN.pdf)
+- [日本語版（PDF）](Standard_Library_Application_Report_CRDU_Public_JA.pdf)
+
+This third report follows the concept paper and the local prototype development report. It documents the phased adoption of reusable components in CRDU, a search tool for retrieving named entities and related records from a fixed local database, and separates observed local improvements from end-to-end outcomes that remain unmeasured.
+
+### Selected application results
+
+- **Related records under a 32 KiB output limit:** For 80 searched names, records included increased from 61 to 214 (approximately **3.51×**), with the payload changing from 32,709 to 32,732 bytes. This comparison concerns the output format, not processing speed.
+- **Local processing time:** A separate comparison of execution methods reduced the median time for 80 names from 545.579 ms to 328.953 ms (**39.7%**), while preserving byte-identical output. External communication and AI response generation were excluded.
+- **Payload during historical research:** Data decreased from 32.97 KB (expanded) to 19.92 KB (duplicates consolidated), then to 1.62 KB (summary for AI). The **95.1%** reduction includes information selection during summarization; it is **not** a measured reduction in total AI tokens or cost.
+- **End-to-end limitation:** The CRDU related-information search took 0.475 s within an approximately 320 s research-to-checkpoint observation (**0.15%**). Improvements to the complete workflow have not been established.
+- **Cross-domain feasibility:** A simulated music catalog returned 400 related records across 80 names within the size limit. These are **synthetic-data tests**, not measurements of an operational catalog.
+
+The Standard Library's isolated contribution cannot be separated from product-specific changes in these comparisons. Overall AI response quality, total token consumption, user time and complete end-to-end efficiency remain open evaluation topics.
+
+### 日本語：CRDU実製品適用報告
+
+構想書・開発報告書に続く第3の報告書です。固定した歴史資料を検索する既存ツールCRDUへ共通処理基盤を適用し、返却情報の収録効率と局所処理時間を評価しました。
+
+- **関連情報の収録：** 最大32 KiBの範囲で、80名称の関連情報は61件から214件（約3.51倍）に増加しました。出力容量は32,709 Bから32,732 Bです。
+- **処理時間：** 別系列の実行方式比較で、80名称検索の中央値は545.579 msから328.953 ms（39.7%短縮）となり、出力のバイト単位一致を確認しました。
+- **情報搬送：** 32.97 KBから19.92 KB、さらにAI向け要約で1.62 KBとなりました。95.1%削減には要約による情報の選別を含み、総トークンや費用の削減率ではありません。
+- **評価範囲：** 実調査の観測時間約320秒に対する検索0.475秒（約0.15%）。音楽カタログは合成データによる試験です。業務全体の改善効果は未実証です。
+
 ## 日本語
 
 半導体設計・EDAの設計思想をAIシステム開発に応用し、AIを非推論業務から解放する共通開発基盤の構想です。AIは思考・非定型判断、Botは実行制御、プログラムは決定論的処理を担います。共通I/O規格・Bus規格・用途別Adapterと再利用可能なライブラリにより、複数の製品に適用できる基盤を目指します。
