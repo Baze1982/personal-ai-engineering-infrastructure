@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="710" viewBox="0 0 1000 710" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="823" viewBox="0 0 1000 823" role="img" aria-labelledby="title desc">
 <title id="title">Personal AI-assisted engineering infrastructure</title>
-<desc id="desc">Logical human governance and development roles, a separate limited communication proof of concept, shared engineering foundations and artifact storage. The PoC is not a deployment claim for every role.</desc>
+<desc id="desc">Logical human governance and development roles, limited communication proof of concept, shared engineering foundations, reusable library layers and artifact storage. StdLib has local and CRDU application evidence; AOL is a public concept proposal.</desc>
 <defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L5 2.5 L0 5 Z" fill="#477ba6"/></marker></defs>
-<rect width="1000" height="710" fill="#ffffff"/>
+<rect width="1000" height="823" fill="#ffffff"/>
 <rect x="12" y="8" width="976" height="79" rx="6" fill="#e7eff8" stroke="#9db5cd" stroke-width="1.4"/>
 <text x="24" y="26" text-anchor="start" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#173653">HUMAN GOVERNANCE</text>
 <rect x="358" y="30" width="554" height="47" rx="6" fill="#c9dced" stroke="#779bbd" stroke-width="1.4"/>
@@ -90,8 +90,23 @@
 <rect x="800" y="578" width="184" height="44" rx="6" fill="#ddd4ec" stroke="#ab99c2" stroke-width="1.4"/>
 <text x="892.0" y="597" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#56416e">Research Support</text>
 <text x="892.0" y="615" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#56416e">Information and analysis</text>
-<rect x="12" y="643" width="976" height="43" rx="6" fill="#e5e9ed" stroke="#a3afb9" stroke-width="1.4"/>
-<text x="24" y="661" text-anchor="start" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#374957">SHARED ARTIFACT STORAGE</text>
-<text x="620" y="671" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#374957">Google Drive · Documents · Baselines · Decisions · Evidence</text>
-<text x="500" y="703" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#52616C">Logical architecture + limited communication PoC; other component maturity and integration status vary.</text>
+<g font-family="Noto Sans, Arial, sans-serif" fill="#32496c">
+ <rect x="12" y="643" width="976" height="102" rx="6" fill="#eef2f7" stroke="#9baec1" stroke-width="1.4"/>
+ <text x="24" y="661" font-size="13" font-weight="600">REUSABLE LIBRARY LAYERS — PUBLIC DOCUMENTATION</text>
+ <rect x="24" y="668" width="416" height="55" rx="6" fill="#dce8f4" stroke="#87a6c5" stroke-width="1.4"/>
+ <text x="232" y="686" font-size="16" font-weight="600" text-anchor="middle">Standard Library (StdLib)</text>
+ <text x="232" y="701" font-size="12" text-anchor="middle">Common I/O · Bus · Deterministic processing</text>
+ <text x="232" y="716" font-size="12" text-anchor="middle">Local prototype + CRDU application evaluation</text>
+ <path d="M554 696 H446" fill="none" stroke="#477ba6" stroke-width="1.6" marker-end="url(#arrow)"/>
+ <text x="500" y="686" font-size="12" text-anchor="middle">Proposed use</text>
+ <rect x="560" y="668" width="416" height="55" rx="6" fill="#e8e1f2" stroke="#aa99c2" stroke-width="1.4"/>
+ <text x="768" y="686" font-size="16" font-weight="600" text-anchor="middle" fill="#56416e">AI Operations Libraries (AOL)</text>
+ <text x="768" y="701" font-size="12" text-anchor="middle" fill="#56416e">Context · Governance · Workflow</text>
+ <text x="768" y="716" font-size="12" text-anchor="middle" fill="#56416e">Public concept and preliminary requirements</text>
+ <text x="500" y="738" font-size="12" text-anchor="middle">Separate evidence scopes; end-to-end workflow gains remain unverified.</text>
+</g>
+<rect x="12" y="756" width="976" height="43" rx="6" fill="#e5e9ed" stroke="#a3afb9" stroke-width="1.4"/>
+<text x="24" y="774" text-anchor="start" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#374957">SHARED ARTIFACT STORAGE</text>
+<text x="620" y="784" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#374957">Google Drive · Documents · Baselines · Decisions · Evidence</text>
+<text x="500" y="816" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#52616C">Logical architecture, limited communication PoC and library research; component maturity and integration status vary.</text>
 </svg>

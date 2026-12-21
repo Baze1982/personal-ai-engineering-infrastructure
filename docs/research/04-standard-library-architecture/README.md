@@ -74,7 +74,13 @@ The Standard Library's isolated contribution cannot be separated from product-sp
 
 合成データによるローカル試験では、修正後133件すべてに合格しました。8,192件から10件を抽出する条件で、送信側の選択により入力本文トークン数を約99.8%削減しました。人間は仕様定義とレビューを担当し、AIが設計・実装・試験・分析・報告書作成を担当しました。
 
-既存製品への導入、外部通信を含む運用評価、実際のAI応答品質・コストの評価は今後の課題です。
+既存製品CRDUへの段階的な適用と局所的な評価については、上記の12月20日付適用報告書にまとめています。StdLib単独の寄与、外部通信を含む業務全体の効率改善、実際のAI応答品質・トークン消費・コストの評価は引き続き課題です。
+
+## Follow-up research / 後続の研究
+
+The 21 December 2026 [AI Operations Libraries concept paper](../05-ai-operations-libraries/README.md) builds on StdLib and the CRDU application study to address recurring checks before and after retrieval. It separately identifies preliminary requirements and conditional estimates for Context, Governance and Workflow. The concept does not provide evidence of AOL implementation or operational savings.
+
+StdLibの開発・適用に続き、検索前後の情報選択、権限照合及び工程管理に着目した[AOL構想・予備要求整理資料](../05-ai-operations-libraries/README.md)を公開しています。
 
 [Back to Research and Design Documents](../README.md)
 

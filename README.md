@@ -8,9 +8,9 @@ The goal is not simply to automate coding, but to make requirements, configurati
 
 ## Conceptual architecture
 
-![Logical engineering architecture, limited PBX-inspired communication PoC, shared foundations and storage](architecture.svg)
+![Logical engineering architecture, limited communication PoC, reusable library layers, shared foundations and storage](architecture.svg)
 
-Public architecture overview updated 16 December 2026. The organizational roles and shared engineering foundations remain a logical design. The communication layer is a separately verified, limited PoC; the diagram does not imply deployment to every role, full integration, or autonomous operation.
+Public architecture overview updated 22 December 2026. The organizational roles and shared engineering foundations remain a logical design. The communication layer depicts the separately verified, limited PoC published on 16 December (automation paused as noted below). The library layers distinguish the locally evaluated StdLib and its CRDU application from the public AOL concept. The diagram does not imply full integration, production deployment to every role, or autonomous operation.
 
 ### AI Communication Platform
 
@@ -43,7 +43,7 @@ Within the published R0.10.1 PoC test scope, chat-to-chat queueing, bidirectiona
 
 ChatGPT and Codex support different parts of the workflow, subject to available capabilities and permissions. Google Drive is used for authorized artifact preservation and handoffs.
 
-### Standard Library Architecture (concept, 18 December 2026)
+### Standard Library Architecture and CRDU application
 
 The proposed common development infrastructure extends the separation of responsibilities: AI focuses on thinking and non-routine judgment, Bots handle execution control, and programs handle deterministic processing. Common I/O and Bus contracts, purpose-specific Adapters, and reusable Standard, Communication, and Artifact Libraries are intended to support multiple products and reduce unnecessary AI workload.
 
@@ -53,7 +53,17 @@ The integrated prototype passed 133/133 local tests after correction. In a synth
 
 Human responsibilities were specification definition and review; AI performed design, implementation, testing, analysis and report preparation.
 
-[Concept paper and development report — English / 日本語](docs/research/04-standard-library-architecture/README.md)
+The application report dated 20 December 2026 extends the public evidence to an existing tool, CRDU. Under a 32 KiB output limit, the number of related records included for 80 names increased from 61 to 214 (3.51×). In a separate local execution-method comparison, median processing time decreased by 39.7% with byte-identical output. These comparisons include product-specific changes and do not establish the isolated contribution of StdLib or end-to-end AI workflow savings.
+
+[Concept paper, development report and CRDU application report — English / 日本語](docs/research/04-standard-library-architecture/README.md)
+
+### AI Operations Libraries (AOL) — public concept, 21 December 2026
+
+The existing CRDU evaluations and preliminary studies of History and Entertainment database workflows motivate an upper layer built on StdLib R0.3.1. AOL proposes reusable rule-based checks for information selection (Context), approval and permission verification (Governance), and workflow state and recovery (Workflow). Each library can operate independently through workflow-specific adapters and common I/O. AI retains interpretation and exception analysis; authorization, execution controls and authoritative records remain within their existing responsibilities.
+
+The public concept paper records 38 preliminary requirements and estimates potential benefits using existing records. These are the findings of the study at the time of the paper, with no claim of final specification baselining, implementation acceptance, operational deployment or measured end-to-end savings. It also reports a single matched comparison of 10 music-catalog queries whose returned data decreased from 20,051 B to 9,384 B (53.20%). This measurement concerns CRDU result size, not AOL performance.
+
+[AI Operations Libraries concept and preliminary requirements — English / 日本語](docs/research/05-ai-operations-libraries/README.md)
 
 ## Development workflow
 
@@ -112,7 +122,8 @@ The publications cover the following topics:
 - **Database Workflow Efficiency:** Separation of deterministic processing and selective information transfer to AI.
 - **Overengineering and Excessive Quality Assurance:** A case study on aligning implementation scope and verification burden with business requirements.
 - **Chat Handover and Operational Design:** A research report on continuity and operational design across conversation handovers.
-- **Standard Library Architecture:** A common development infrastructure concept to free AI from non-reasoning work, followed by a locally evaluated prototype development report.
+- **Standard Library Architecture:** A common development infrastructure concept, local prototype development report and CRDU application report.
+- **AI Operations Libraries:** A proposed upper layer for information selection, permission checks and workflow management, based on preliminary requirements and workflow observations.
 
 **[Browse Research and Design Documents](docs/research/README.md)**
 
