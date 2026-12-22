@@ -1,11 +1,13 @@
 # AI Operations Libraries (AOL)
 
-**A proposed set of libraries for standardizing how AI manages tasks**
+**Technical concept and conceptual design for standardizing how AI manages tasks**
 
-Public technical concept paper | 21 December 2026 | Proposal and preliminary requirements
+## Publications
 
-- [English edition (PDF)](AI_Operations_Libraries_Concept_EN.pdf)
-- [日本語版（PDF）](AI_Operations_Libraries_Concept_JA.pdf)
+| Report | English | 日本語 | Scope |
+| --- | --- | --- | --- |
+| Technical concept | [PDF](AI_Operations_Libraries_Concept_EN.pdf) | [PDF](AI_Operations_Libraries_Concept_JA.pdf) | Proposal and 38 preliminary requirements; 21 December 2026 |
+| Conceptual design report | [PDF](AOL_Conceptual_Design_Report_EN.pdf) | [PDF](AOL_Conceptual_Design_Report_JA.pdf) | Design and synthetic verification of 39 requirements; 21 December 2026 |
 
 ## Background and scope
 
@@ -29,6 +31,20 @@ The paper also presents calculated reductions in the sizes of selected records a
 
 The paper reflects the study and proposal dated 21 December 2026. Implementation, operational evaluation and acceptance are separate stages.
 
+## Conceptual design outcomes
+
+The conceptual design adds one development requirement to preserve standalone StdLib operation and backward compatibility with its Bus mechanism. It assigns all 39 requirements to responsible layers and defines their acceptance criteria. Context, Governance and Workflow remain independently selectable; actual execution and authoritative records remain with the host application.
+
+| Design-stage verification | Recorded result |
+| --- | --- |
+| Requirement allocation | 39/39 assigned without duplication or omission |
+| Standalone StdLib regression | 133/133 existing tests passed |
+| Step-start prerequisites (synthetic model) | Only 1 of 1,080 combinations met all prerequisites and reached the host's final checks |
+| Post-attempt conditions across six states (synthetic model) | 11,664/11,664 matched expectations |
+| Split transfers and receipt checks (synthetic model) | 58,608/58,608 matched expectations |
+
+These are different verification scopes; they are not additive. A correct hold counts as an expected result. The conceptual model does not establish AOL implementation acceptance, live deployment or measured workload, token or end-to-end time savings.
+
 ## 日本語
 
 標準ライブラリ（StdLib）の開発とCRDUへの適用に続き、検索前後にAIが繰り返す情報の選択、権限の照合、工程の管理を対象とした技術構想資料です。StdLib R0.3.1を基盤に、Context、Governance、Workflowの3ライブラリを独立して利用できる構成を提案します。
@@ -36,6 +52,8 @@ The paper reflects the study and proposal dated 21 December 2026. Implementation
 歴史DBの業務記録及び娯楽DBの音楽カタログ等の業務記録を用いて、構想時点の予備要求38件を整理しています。音楽カタログに関する同一10検索の単発比較では、検索結果の容量が20,051 Bから9,384 B（53.20%削減）となりました。
 
 掲載する観測値・試算は対象範囲を限定したものです。AOLの実装結果、正式要求仕様の確定、業務全体の時間短縮、総トークン削減及び実製品での稼働実績は、本資料の報告範囲に含みません。
+
+概念設計報告書では、StdLib単独動作とBus互換性の維持を独立要件として追加し、全39要求の責任分担と確認条件を整理しました。既存StdLibの回帰試験133件が合格し、合成モデルでは試行後条件11,664通り及び分割搬送・受領確認58,608通りが期待値と一致しました。操作を止めるべき条件で保留することも期待結果に含みます。設計段階の確認であり、AOL実装の受入認定、実環境起動、業務効率化の実測値を示すものではありません。
 
 - [StdLib構想・開発・CRDU適用報告](../04-standard-library-architecture/README.md)
 - [Back to Research and Design Documents](../README.md)
