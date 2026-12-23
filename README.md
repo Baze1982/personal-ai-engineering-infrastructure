@@ -57,7 +57,7 @@ The application report dated 20 December 2026 extends the public evidence to an 
 
 [Concept paper, development report and CRDU application report — English / 日本語](docs/research/04-standard-library-architecture/README.md)
 
-### AI Operations Libraries (AOL) — public concept and conceptual design, 21 December 2026
+### AI Operations Libraries (AOL) — concept, design and implementation, 21–22 December 2026
 
 The existing CRDU evaluations and preliminary studies of History and Entertainment database workflows motivate an upper layer built on StdLib R0.3.1. AOL proposes reusable rule-based checks for information selection (Context), approval and permission verification (Governance), and workflow state and recovery (Workflow). Each library can operate independently through workflow-specific adapters and common I/O. AI retains interpretation and exception analysis; authorization, execution controls and authoritative records remain within their existing responsibilities.
 
@@ -65,7 +65,11 @@ The public concept paper records 38 preliminary requirements and estimates poten
 
 The conceptual design report extends the preliminary 38 requirements to 39 by explicitly preserving standalone StdLib operation and Bus backward compatibility. It defines common interfaces, application/library responsibility boundaries, decision and recovery criteria, and checks them using synthetic decision models. This is design-stage evidence, not implementation acceptance or production qualification. End-to-end efficiency gains remain unverified.
 
-[AI Operations Libraries concept and conceptual design reports — English / 日本語](docs/research/05-ai-operations-libraries/README.md)
+The development report documents implementation and verification in an isolated environment. Separate development and review roles within the same AI-assisted project assessed 39 requirements. The initial review confirmed 20. After corrections, all 39 were met and all 16 findings were resolved. The compatibility checks covered CRDU 0.5 (History Rev744 RC2 and Hobby RC2). CRDU Next was outside scope. Production performance and end-to-end savings remain unverified.
+
+Development report · [English PDF](docs/research/05-ai-operations-libraries/AOL_Development_Report_EN.pdf) · [日本語 PDF](docs/research/05-ai-operations-libraries/AOL_Development_Report_JA.pdf)
+
+[All AI Operations Libraries reports — English / 日本語](docs/research/05-ai-operations-libraries/README.md)
 
 ## Development workflow
 
@@ -125,7 +129,7 @@ The publications cover the following topics:
 - **Overengineering and Excessive Quality Assurance:** A case study on aligning implementation scope and verification burden with business requirements.
 - **Chat Handover and Operational Design:** A research report on continuity and operational design across conversation handovers.
 - **Standard Library Architecture:** A common development infrastructure concept, local prototype development report and CRDU application report.
-- **AI Operations Libraries:** Technical concept and conceptual design reports for the upper layer that handles information selection, permission checks and workflow management.
+- **AI Operations Libraries:** Technical concept, conceptual design and development reports for the upper layer that handles information selection, permission checks and workflow management.
 
 **[Browse Research and Design Documents](docs/research/README.md)**
 
